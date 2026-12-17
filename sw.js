@@ -1,4 +1,4 @@
-const CACHE='smart-price-hunter-v1';
+const CACHE='smart-price-hunter-v2';
 const FILES=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES))));
 self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
